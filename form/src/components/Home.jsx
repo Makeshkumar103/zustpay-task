@@ -1,18 +1,18 @@
-import React from 'react'
+// import React from 'react'
 
 
-const Home = ({ name, email, dob, age, setName, setEmail, setDob, setAge, handleSubmit }) => {
+// const Home = ({ name, email, dob, age, setName, setEmail, setDob, setAge, handleSubmit }) => {
     
     
-  return (
+//   return (
 
-    <div>
-        <h1>Home</h1>
-    </div>
-  )
-}
+//     <div>
+//         <h1>Home</h1>
+//     </div>
+//   )
+// }
 
-export default Home
+// export default Home
 
 
 // i want to post the form data in mongo DB and retrive the form data and display in table. create apis for that. and connect it to mongo DB. [/api/firstapi(post)],[/api/secondapi(get)],[/api/firstdb(post)],[/api/seconddb(get)]

@@ -84,12 +84,6 @@ function App() {
         </form>
         {loading ? <p>Loading...</p> : <Table records={tableData} />}
       </div>
-
-
-      <Fro m
-
-        handleSubmit={handleSubmit}
-      />
     </>
   )
 }
